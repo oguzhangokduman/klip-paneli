@@ -1,0 +1,9 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Klip Paneli - TikTok</title><meta name="robots" content="noindex"></head>
+<body style="font-family:system-ui,sans-serif;padding:40px;text-align:center">
+<p id="m">Klip Paneli'ne yönlendiriliyor…</p>
+<script>
+// Kodu yalnız aynı bilgisayardaki yerel panele iletir; hiçbir yere kaydetmez.
+var q = location.search || "";
+if (q) { location.replace("http://127.0.0.1:8767/oauth/tiktok/callback" + q); }
+else { document.getElementById("m").textContent = "Yetkilendirme bilgisi bulunamadı."; }
+</script></body></html>
